@@ -62,6 +62,16 @@ The rules live in `src/lib/game.js` as plain functions (`getResult`, `applyScore
 - Challenge — https://www.frontendmentor.io/challenges/rock-paper-scissors-game-pTgwgvgH
 - Portfolio — https://dimetuuna.github.io/portfolio
 
+
+## Related projects
+
+More front-end work by [Pablo Bermejo](https://github.com/dimetuuna):
+
+- [Portfolio](https://github.com/dimetuuna/portfolio) — the bilingual Next.js site that presents this and every other project.
+- [Multi-step Form](https://github.com/dimetuuna/multi-step-form) — a four-step subscription flow built with Vite and TypeScript.
+- [Interactive Card Details Form](https://github.com/dimetuuna/interactive-card-details-form) — a card form with live preview and per-field validation.
+
+
 ## Author
 
 Built by [Pablo Bermejo](https://github.com/dimetuuna).
